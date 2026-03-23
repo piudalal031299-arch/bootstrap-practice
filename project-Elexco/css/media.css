@@ -1,0 +1,23 @@
+@media (max-width:768px){
+    .menu{
+        display: block;
+    
+    }
+    .header-icon img{
+        display: none;
+    }
+    .nav{
+        display: none;
+    }
+    footer{
+        text-align: center;
+    }
+    .paypal img{
+    width:60px;
+    }
+}
+@media (max-width:425px){
+    .footer-links{
+        margin-left: -35px;
+    }
+}

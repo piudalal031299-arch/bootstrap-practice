@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul, li, a {
+    text-decoration: none;
+    list-style: none;
+}
+.icon{
+    width: calc(20px + .3vw);
+}
+button{
+    padding:  3px 5px;
+    color: #FFF;
+    background-color: #0d55a8;
+    border:none;
+    border-radius: 3px;
+}
+button:focus{
+    color: #0d55a8;
+    background-color: #fff;
+    border: 2px solid #0d55a8;
+}
+.menu{
+    display: none;
+}
+.neg-mer{
+    margin: -30px;
+}
+.sec3-card{
+    display: flex;
+    align-items: stretch;
+}
+.sec3-cont h2{
+    font-size: calc(1rem + 1vw);
+}
+.sec3-cont p{
+    font-size: calc(12px + .3vw);
+}
+footer{
+    background: #0d55a8;
+}
+.footer-links li a{
+    color: #FFF;
+    text-transform: capitalize;
+
+}
